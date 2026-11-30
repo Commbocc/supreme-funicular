@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/v2/assets/*"
+  to = "https://assets.contentstack.io/v3/assets/:splat"
+  status = 200
+  force = true
